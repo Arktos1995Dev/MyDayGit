@@ -1,0 +1,16 @@
+{
+  "name": "daily-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "pages:dev": "wrangler pages dev ./public",
+    "pages:deploy": "wrangler pages deploy ./public",
+    "d1:create": "wrangler d1 create daily-planner",
+    "d1:migrate:local": "wrangler d1 migrations apply daily-planner --local",
+    "d1:migrate:remote": "wrangler d1 migrations apply daily-planner --remote"
+  },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "engines": { "node": ">=22.5.0" }
+}

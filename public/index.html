@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8"><title>Мой день — Planner</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">◷</span><span>daybook</span><button class="icon-button mobile-close" data-action="nav-toggle" aria-label="Закрыть меню">×</button></div>
+      <div class="workspace-label">МОЁ ПРОСТРАНСТВО</div>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <button class="nav-item active" data-page="today"><span class="nav-icon">◫</span>Главная</button>
+        <button class="nav-item" data-page="schedule"><span class="nav-icon">▦</span>Расписание</button>
+        <button class="nav-item" data-page="timer"><span class="nav-icon">◴</span>Таймер</button>
+        <button class="nav-item" data-page="tasks"><span class="nav-icon">☷</span>Задачи <span class="nav-count" id="nav-task-count">0</span></button>
+        <button class="nav-item" data-page="projects"><span class="nav-icon">▱</span>Проекты</button>
+        <button class="nav-item" data-page="habits"><span class="nav-icon">↗</span>Привычки</button>
+        <button class="nav-item" data-page="notes"><span class="nav-icon">▤</span>Заметки</button>
+        <button class="nav-item" data-page="stats"><span class="nav-icon">▥</span>Статистика</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-date"><span class="tiny-dot"></span><span id="sidebar-date">Сегодня</span></div>
+        <button class="nav-item settings-link" data-page="settings"><span class="nav-icon">⚙</span>Настройки</button>
+        <div class="profile"><div class="avatar">Я</div><div><div class="profile-name">Моё пространство</div><div class="profile-sub">Личный планировщик</div></div><button class="icon-button" data-action="theme" aria-label="Переключить тему">◐</button></div>
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" data-action="nav-toggle"></div>
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left"><button class="icon-button mobile-menu" data-action="nav-toggle" aria-label="Открыть меню">☰</button><div class="crumb">Личное пространство <span>/</span> <strong id="page-crumb">Главная</strong></div></div>
+        <div class="topbar-actions"><label class="search-box"><span>⌕</span><input id="global-search" type="search" placeholder="Поиск"><kbd>⌘ K</kbd></label><button class="button primary" data-action="new-task"><span>＋</span> Новая задача</button></div>
+      </header>
+      <div class="page-content" id="page-content" aria-live="polite"></div>
+    </main>
+  </div>
+  <div id="modal-root"></div><div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
