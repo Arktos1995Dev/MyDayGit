@@ -5,9 +5,9 @@
   "compatibility_date": "2026-11-15",
   "d1_databases": [
     {
-      "binding": "DB",
+      "binding": "daily_planner",
       "database_name": "daily-planner",
-      "database_id": "948506ca-e9eb-4fac-bcc6-d5871e8c5cf7",
+      "database_id": "61aebf45-460d-459b-a18c-43f7702045af",
       "migrations_dir": "migrations"
     }
   ]
